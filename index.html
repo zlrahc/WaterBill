@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Water Billing Statement</title>
+    
+        <script src="script.js" defer></script>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="container">
+        <form class="details" id="billingForm">
+            <h1>Water Billing Statement</h1>
+
+            <label for="name">Customer Name</label><br>
+            <input type="text" id="name" required><br>
+
+            <label for="consumption">Water Consumption (Cubic Meter)</label><br>
+            <input type="number" id="consumption" min="0" step="any" required><br>
+
+            <label for="type">Customer Type</label><br>
+            <select id="type" required>
+                <option value="Regular">Regular</option>
+                <option value="Senior Citizen">Senior Citizen (25% Discount)</option>
+                <option value="Solo Parent">Solo Parent (15% Discount)</option>
+            </select><br>
+
+            <button type="submit">Generate Bill</button> 
+            <button type="button" id="clearBtn">Clear</button>
+        </form>
+
+        <p class="transaction-count" id="transactionText">Transaction Processed: 0</p>
+
+        <section class="billing-container">
+            <p class="bill" id="receiptOutput"></p>
+        </section>
+    </div>
+</body>
+</html>
